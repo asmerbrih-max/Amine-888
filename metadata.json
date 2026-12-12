@@ -1,0 +1,6 @@
+{
+  "name": "SeedLab AI",
+  "description": "Personal productivity and AI agent workspace inspired by botanical cultivation, PII-safe validation, and structured knowledge harvesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
